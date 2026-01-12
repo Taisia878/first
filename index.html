@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+    <div id="favbook"> </div>
+
+
+    <script type="text/babel">
+        let div = document.getElementById("favbook");
+
+        const favbook = ReactDOM.createRoot(div);
+
+        favbook.render(<div>
+            <h1> Залізне полум'я</h1>
+             <img width= "250px" src="https://book-ye.com.ua/media/catalog/product/cache/79524a38d3bc3d0f3b6015a08841400c/3/f/3fbf3e12-2975-11ef-81a1-005056857596_ad941242-2976-11ef-81a1-005056857596.jpg" alt="book"></img>
+              <p>Сари Дж. Маас</p>
+              <p>Романтическое фэнтези</p>
+              <p>448 ст</p>
+              <p>Читачі хвалять книгу за неймовірну атмосферу, сильний розвиток головної героїні
+                 та емоційну напругу. Багато хто зазначає, що фінал книги «Під Горою» — найдинамічніша та найвражаюча частина.</p>
+        </div>);
+
+        
+    </script>
+</body>
+
+</html>
